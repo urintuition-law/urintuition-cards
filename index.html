@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Юр-Интуиция — электронная визитка</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet"> <!-- [web:22] -->
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"> <!-- [web:18] -->
+
+    <!-- AOS Animations -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"> <!-- [web:11] -->
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="top"></div>
+
+<!-- Темный/светлый режим -->
+<div class="theme-toggle">
+    <input type="checkbox" id="themeSwitch">
+    <label for="themeSwitch" class="theme-switch-label">
+        <i class="fa-solid fa-sun"></i>
+        <span class="theme-switch-slider"></span>
+        <i class="fa-solid fa-moon"></i>
+    </label>
+</div>
+
+<!-- Кнопка наверх -->
+<button id="backToTop" class="back-to-top" aria-label="Наверх">
+    <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<!-- Основной контейнер для экспорта в PDF -->
+<main id="business-card" class="page-wrapper">
+
+    <!-- Декоративный фон с колоннами -->
+    <div class="marble-bg"></div>
+    <div class="columns-overlay"></div>
+
+    <!-- Герой-блок -->
+    <section class="hero-section fade-section" id="hero">
+        <div class="hero-inner glass-card" data-aos="fade-up">
+            <div class="hero-left">
+                <div class="hero-text">
+                    <h1 class="hero-title">Юр-Интуиция</h1>
+                    <h2 class="hero-subtitle">коллегия адвокатов</h2>
+                    <p class="hero-tagline">
+                        Юридическая защита с клиентским сервисом.
+                    </p>
+                </div>
+                <div class="hero-actions">
+                    <a href="tel:+79117878654" class="btn primary-btn pulse-btn">
+                        <i class="fa-solid fa-phone"></i>
+                        Позвонить
+                    </a>
+                    <a href="mailto:info@urintuition.ru" class="btn secondary-btn">
+                        <i class="fa-solid fa-envelope"></i>
+                        Написать
+                    </a>
+                    <a href="https://urintuition.ru/" target="_blank" rel="noopener" class="btn tertiary-btn">
+                        <i class="fa-solid fa-globe"></i>
+                        Сайт
+                    </a>
+                </div>
+            </div>
+            <div class="hero-right hero-right-placeholder">
+                <div class="hero-placeholder-card">
+                    <div class="hero-placeholder-title">
+                        Адвокат Наталья Быстрова
+                    </div>
+                    <div class="hero-placeholder-subtitle">
+                        Президент коллегии
+                    </div>
+                    <p class="hero-placeholder-text">
+                        Персональное сопровождение сложных юридических задач, стратегическое видение и опора на многолетнюю практику.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section class="section contacts-section fade-section" id="contacts">
+        <div class="section-header" data-aos="fade-up">
+            <h3 class="section-title">Контакты</h3>
+            <div class="section-line"></div>
+        </div>
+        <div class="contacts-grid glass-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="contact-item">
+                <div class="contact-icon">
+                    <i class="fa-solid fa-phone"></i>
+                </div>
+                <div class="contact-content">
+                    <div class="contact-label">Телефон</div>
+                    <a href="tel:+79117878654" class="contact-link">
+                        +7 (911) 787-86-54
+                    </a>
+                </div>
+            </div>
+            <div class="contact-item">
+                <div class="contact-icon">
+                    <i class="fa-solid fa-envelope"></i>
+                </div>
+                <div class="contact-content">
+                    <div class="contact-label">E-mail</div>
+                    <a href="mailto:info@urintuition.ru" class="contact-link">
+                        info@urintuition.ru
+                    </a>
+                </div>
+            </div>
+            <div class="contact-item contact-address">
+                <div class="contact-icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div class="contact-content">
+                    <div class="contact-label">Адрес</div>
+                    <p class="contact-address-text">
+                        191011, Санкт-Петербург,<br>
+                        БЦ «Офисный дом на Итальянской 2»<br>
+                        наб. Канала Грибоедова, д.6/2 литера А<br>
+                        офис 512
+                    </p>
+                    <a href="https://yandex.ru/maps/?text=Санкт-Петербург%2C%20наб.%20Канала%20Грибоедова%2C%20д.6%2F2%20литера%20А%2C%20офис%20512" target="_blank" rel="noopener" class="btn outline-btn">
+                        <i class="fa-solid fa-map-location-dot"></i>
+                        Открыть карту
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Telegram -->
+    <section class="section telegram-section fade-section" id="telegram">
+        <div class="section-header" data-aos="fade-up">
+            <h3 class="section-title">Telegram</h3>
+            <div class="section-line"></div>
+        </div>
+        <div class="telegram-grid" data-aos="fade-up" data-aos-delay="100">
+            <!-- Карточка 1 -->
+            <article class="tg-card glass-card" data-tg-type="partners">
+                <div class="tg-card-badge">
+                    <i class="fa-solid fa-scale-balanced"></i>
+                </div>
+                <h4 class="tg-card-title">Юридические партнеры</h4>
+                <p class="tg-card-subtitle">Для коллег-юристов</p>
+                <p class="tg-card-text">
+                    Пространство для профессионального общения, обмена опытом и выстраивания надежного партнерства между практикующими юристами.
+                </p>
+                <a href="https://t.me/urpartnerstvo" target="_blank" rel="noopener" class="tg-card-link">
+                    <i class="fa-brands fa-telegram"></i>
+                    t.me/urpartnerstvo
+                </a>
+            </article>
+
+            <!-- Карточка 2 -->
+            <article class="tg-card glass-card" data-tg-type="clients">
+                <div class="tg-card-badge">
+                    <i class="fa-solid fa-user-tie"></i>
+                </div>
+                <h4 class="tg-card-title">ЖЗЛ адвоката Быстровой</h4>
+                <p class="tg-card-subtitle">Для клиентов</p>
+                <p class="tg-card-text">
+                    Живая хроника адвокатской практики: полезные кейсы, истории из реальной работы и рекомендации на понятном языке.
+                </p>
+                <a href="https://t.me/lawyerbystrova" target="_blank" rel="noopener" class="tg-card-link">
+                    <i class="fa-brands fa-telegram"></i>
+                    t.me/lawyerbystrova
+                </a>
+            </article>
+
+            <!-- Карточка 3 -->
+            <article class="tg-card glass-card" data-tg-type="assistant">
+                <div class="tg-card-badge">
+                    <i class="fa-solid fa-robot"></i>
+                </div>
+                <h4 class="tg-card-title">Ассистент Юр-Интуиция</h4>
+                <p class="tg-card-subtitle">Цифровой помощник</p>
+                <p class="tg-card-text">
+                    Умный ассистент для быстрого ориентирования в услугах, первичных вопросов и коммуникации с Коллегией.
+                </p>
+                <a href="https://t.me/assistant_intuition" target="_blank" rel="noopener" class="tg-card-link">
+                    <i class="fa-brands fa-telegram"></i>
+                    t.me/assistant_intuition
+                </a>
+            </article>
+        </div>
+    </section>
+
+    <!-- Социальные сети -->
+    <section class="section social-section fade-section" id="social">
+        <div class="section-header" data-aos="fade-up">
+            <h3 class="section-title">Социальные сети</h3>
+            <div class="section-line"></div>
+        </div>
+        <div class="social-grid glass-card" data-aos="fade-up" data-aos-delay="100">
+            <a href="https://vk.com/id2538025" target="_blank" rel="noopener" class="social-item">
+                <div class="social-icon vk">
+                    <i class="fa-brands fa-vk"></i>
+                </div>
+                <div class="social-content">
+                    <div class="social-label">VK профиль</div>
+                    <div class="social-link">vk.com/id2538025</div>
+                </div>
+            </a>
+            <a href="https://vk.com/lawyerbystrova" target="_blank" rel="noopener" class="social-item">
+                <div class="social-icon vk">
+                    <i class="fa-brands fa-vk"></i>
+                </div>
+                <div class="social-content">
+                    <div class="social-label">VK сообщество</div>
+                    <div class="social-link">vk.com/lawyerbystrova</div>
+                </div>
+            </a>
+            <a href="https://dzen.ru/akurintuition" target="_blank" rel="noopener" class="social-item">
+                <div class="social-icon dzen">
+                    <i class="fa-solid fa-book-open-reader"></i>
+                </div>
+                <div class="social-content">
+                    <div class="social-label">Дзен</div>
+                    <div class="social-link">dzen.ru/akurintuition</div>
+                </div>
+            </a>
+            <a href="https://www.instagram.com/natalyabystrova.ru" target="_blank" rel="noopener" class="social-item">
+                <div class="social-icon instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </div>
+                <div class="social-content">
+                    <div class="social-label">Instagram</div>
+                    <div class="social-link">instagram.com/natalyabystrova.ru</div>
+                </div>
+            </a>
+            <a href="https://youtube.com/@natalyabystrova" target="_blank" rel="noopener" class="social-item">
+                <div class="social-icon youtube">
+                    <i class="fa-brands fa-youtube"></i>
+                </div>
+                <div class="social-content">
+                    <div class="social-label">YouTube</div>
+                    <div class="social-link">youtube.com/@natalyabystrova</div>
+                </div>
+            </a>
+            <a href="https://urintuition.ru/" target="_blank" rel="noopener" class="social-item">
+                <div class="social-icon site">
+                    <i class="fa-solid fa-globe"></i>
+                </div>
+                <div class="social-content">
+                    <div class="social-label">Сайт</div>
+                    <div class="social-link">urintuition.ru</div>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- Кнопка скачать PDF -->
+    <section class="section pdf-section fade-section" id="pdf">
+        <div class="section-header" data-aos="fade-up">
+            <h3 class="section-title">Экспорт визитки</h3>
+            <div class="section-line"></div>
+        </div>
+        <div class="pdf-actions" data-aos="fade-up" data-aos-delay="100">
+            <button id="downloadPdfBtn" class="btn primary-btn pulse-btn">
+                <i class="fa-solid fa-file-pdf"></i>
+                Скачать PDF
+            </button>
+            <p class="pdf-note">
+                Визитка будет сохранена в формате PDF с сохранением общего визуального оформления.
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer fade-section" id="footer">
+        <div class="footer-inner glass-card" data-aos="fade-up">
+            <p class="footer-text">
+                Мы будем рады сотрудничеству с вами!
+            </p>
+            <p class="footer-text">
+                Вместе мы сможем достичь лучших результатов в решении ваших юридических вопросов.
+            </p>
+        </div>
+    </footer>
+</main>
+
+<!-- JS библиотеки -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script> <!-- [web:11] -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script> <!-- [web:11] -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script> <!-- [web:17] -->
+
+<!-- Custom script -->
+<script src="script.js"></script>
+
+</body>
+</html>
